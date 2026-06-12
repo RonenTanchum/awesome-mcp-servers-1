@@ -296,6 +296,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 - <img src="https://www.make.com/favicon.ico" height="14"/> [Make](https://github.com/integromat/make-mcp-server)<sup><sup>⭐</sup></sup> - Turn Make scenarios into callable tools for AI assistants.
 - <img src="https://www.taskade.com/favicon.ico" height="14"/> [Taskade MCP](https://github.com/taskade/mcp)<sup><sup>⭐</sup></sup> - Official Taskade MCP server + OpenAPI → MCP codegen to build AI agent tools from any API and connect Taskade to Claude, Cursor, and more.
+- <img src="https://gomission.io/mission-dot.svg" height="14"/> [Mission](https://github.com/gomission/mcp) - **Trust Graduation gate for AI agents.** Gates consequential actions (send email, post, schedule, spend) per action class with receipts. Remote MCP at `claude.gomission.io/mcp/` with OAuth 2.1 and 16 tools (12 read + 4 ceremony primitives). One-command install: `npx -y @gomission/mcp install-claude`. Listed in the official MCP Registry as `io.github.gomission/mcp`. Open spec: Trust Graduation v0.1 + reference wrapper at `@gomission/trust-graduation` for any agent runtime.
 
 <br />
 
